@@ -1,0 +1,30 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+header, nav, footer, aside, main {
+  background-color: #e9ecef; /* Light grey from your image */
+  padding: 20px;
+  border-radius: 4px;
+}
+
+/* This creates the 3-column middle section */
+.container {
+  display: flex;
+  gap: 10px;
+  height: 400px; /* Adjust height as needed */
+}
+
+aside {
+  flex: 1; /* Sidebars take up 1 part of space */
+}
+
+main {
+  flex: 3; /* Main content takes up 3 parts of space */
+}
